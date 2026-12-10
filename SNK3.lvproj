@@ -100,6 +100,7 @@
 				<Item Name="LabVIEWHTTPClient.lvlib" Type="Library" URL="/&lt;vilib&gt;/httpClient/LabVIEWHTTPClient.lvlib"/>
 				<Item Name="Longest Line Length in Pixels.vi" Type="VI" URL="/&lt;vilib&gt;/Utility/error.llb/Longest Line Length in Pixels.vi"/>
 				<Item Name="LVBoundsTypeDef.ctl" Type="VI" URL="/&lt;vilib&gt;/Utility/miscctls.llb/LVBoundsTypeDef.ctl"/>
+				<Item Name="LVCursorListTypeDef.ctl" Type="VI" URL="/&lt;vilib&gt;/Utility/miscctls.llb/LVCursorListTypeDef.ctl"/>
 				<Item Name="LVNumericRepresentation.ctl" Type="VI" URL="/&lt;vilib&gt;/numeric/LVNumericRepresentation.ctl"/>
 				<Item Name="LVPositionTypeDef.ctl" Type="VI" URL="/&lt;vilib&gt;/Utility/miscctls.llb/LVPositionTypeDef.ctl"/>
 				<Item Name="LVRangeTypeDef.ctl" Type="VI" URL="/&lt;vilib&gt;/Utility/miscctls.llb/LVRangeTypeDef.ctl"/>
@@ -131,7 +132,6 @@
 				<Item Name="Path To Command Line String.vi" Type="VI" URL="/&lt;vilib&gt;/AdvancedString/Path To Command Line String.vi"/>
 				<Item Name="Path to URL.vi" Type="VI" URL="/&lt;vilib&gt;/printing/PathToURL.llb/Path to URL.vi"/>
 				<Item Name="PathToUNIXPathString.vi" Type="VI" URL="/&lt;vilib&gt;/Platform/CFURL.llb/PathToUNIXPathString.vi"/>
-				<Item Name="Read Delimited Spreadsheet (DBL).vi" Type="VI" URL="/&lt;vilib&gt;/Utility/file.llb/Read Delimited Spreadsheet (DBL).vi"/>
 				<Item Name="Read Delimited Spreadsheet (I64).vi" Type="VI" URL="/&lt;vilib&gt;/Utility/file.llb/Read Delimited Spreadsheet (I64).vi"/>
 				<Item Name="Read Delimited Spreadsheet (string).vi" Type="VI" URL="/&lt;vilib&gt;/Utility/file.llb/Read Delimited Spreadsheet (string).vi"/>
 				<Item Name="Read Delimited Spreadsheet.vi" Type="VI" URL="/&lt;vilib&gt;/Utility/file.llb/Read Delimited Spreadsheet.vi"/>
@@ -197,6 +197,7 @@
 			<Item Name="MeasControl2.ctl" Type="VI" URL="../Control_EU/MeasControl2.ctl"/>
 			<Item Name="Menu.rtm" Type="Document" URL="../Menu.rtm"/>
 			<Item Name="OptionPACK5.ctl" Type="VI" URL="../Control_EU/OptionPACK5.ctl"/>
+			<Item Name="SE_Read Delimited Spreadsheet (DBL).vi" Type="VI" URL="../../LV_Star/SubVI/SE_Read Delimited Spreadsheet (DBL).vi"/>
 			<Item Name="Status_pack5.ctl" Type="VI" URL="../Control_EU/Status_pack5.ctl"/>
 			<Item Name="test2.vi" Type="VI" URL="../../_lib/LeCroy Wave Series/test2.vi"/>
 			<Item Name="UNDT_ClusterPackRevers (Type).ctl" Type="VI" URL="../Control_EU/UNDT_ClusterPackRevers (Type).ctl"/>
@@ -238,7 +239,7 @@
 				<Property Name="Destination[2].path.type" Type="Str">relativeToProject</Property>
 				<Property Name="DestinationCount" Type="Int">3</Property>
 				<Property Name="Exe_iconItemID" Type="Ref">/My Computer/ico/SNK3_v2.ico</Property>
-				<Property Name="Source[0].itemID" Type="Str">{4C705302-D5C9-4672-9850-360CAF3240A6}</Property>
+				<Property Name="Source[0].itemID" Type="Str">{C436C113-9BE0-49B2-A591-25DCD509E28E}</Property>
 				<Property Name="Source[0].type" Type="Str">Container</Property>
 				<Property Name="Source[1].destinationIndex" Type="Int">0</Property>
 				<Property Name="Source[1].itemID" Type="Ref">/My Computer/SNK3_HF.vi</Property>
