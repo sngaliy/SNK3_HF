@@ -30,7 +30,7 @@
 			<Item Name="television_tv_home_appliances_icon_229777.ico" Type="Document" URL="../ico/television_tv_home_appliances_icon_229777.ico"/>
 			<Item Name="television_tv_home_appliances_icon_229777.png" Type="Document" URL="../ico/television_tv_home_appliances_icon_229777.png"/>
 		</Item>
-		<Item Name="Log" Type="Folder"/>
+		<Item Name="log" Type="Folder"/>
 		<Item Name="SubVI" Type="Folder" URL="../SubVI">
 			<Property Name="NI.DISK" Type="Bool">true</Property>
 		</Item>
@@ -102,7 +102,6 @@
 				<Item Name="LVBoundsTypeDef.ctl" Type="VI" URL="/&lt;vilib&gt;/Utility/miscctls.llb/LVBoundsTypeDef.ctl"/>
 				<Item Name="LVCursorListTypeDef.ctl" Type="VI" URL="/&lt;vilib&gt;/Utility/miscctls.llb/LVCursorListTypeDef.ctl"/>
 				<Item Name="LVNumericRepresentation.ctl" Type="VI" URL="/&lt;vilib&gt;/numeric/LVNumericRepresentation.ctl"/>
-				<Item Name="LVPositionTypeDef.ctl" Type="VI" URL="/&lt;vilib&gt;/Utility/miscctls.llb/LVPositionTypeDef.ctl"/>
 				<Item Name="LVRangeTypeDef.ctl" Type="VI" URL="/&lt;vilib&gt;/Utility/miscctls.llb/LVRangeTypeDef.ctl"/>
 				<Item Name="LVRectTypeDef.ctl" Type="VI" URL="/&lt;vilib&gt;/Utility/miscctls.llb/LVRectTypeDef.ctl"/>
 				<Item Name="LVRowAndColumnTypeDef.ctl" Type="VI" URL="/&lt;vilib&gt;/Utility/miscctls.llb/LVRowAndColumnTypeDef.ctl"/>
@@ -132,6 +131,7 @@
 				<Item Name="Path To Command Line String.vi" Type="VI" URL="/&lt;vilib&gt;/AdvancedString/Path To Command Line String.vi"/>
 				<Item Name="Path to URL.vi" Type="VI" URL="/&lt;vilib&gt;/printing/PathToURL.llb/Path to URL.vi"/>
 				<Item Name="PathToUNIXPathString.vi" Type="VI" URL="/&lt;vilib&gt;/Platform/CFURL.llb/PathToUNIXPathString.vi"/>
+				<Item Name="Read Delimited Spreadsheet (DBL).vi" Type="VI" URL="/&lt;vilib&gt;/Utility/file.llb/Read Delimited Spreadsheet (DBL).vi"/>
 				<Item Name="Read Delimited Spreadsheet (I64).vi" Type="VI" URL="/&lt;vilib&gt;/Utility/file.llb/Read Delimited Spreadsheet (I64).vi"/>
 				<Item Name="Read Delimited Spreadsheet (string).vi" Type="VI" URL="/&lt;vilib&gt;/Utility/file.llb/Read Delimited Spreadsheet (string).vi"/>
 				<Item Name="Read Delimited Spreadsheet.vi" Type="VI" URL="/&lt;vilib&gt;/Utility/file.llb/Read Delimited Spreadsheet.vi"/>
@@ -197,7 +197,6 @@
 			<Item Name="MeasControl2.ctl" Type="VI" URL="../Control_EU/MeasControl2.ctl"/>
 			<Item Name="Menu.rtm" Type="Document" URL="../Menu.rtm"/>
 			<Item Name="OptionPACK5.ctl" Type="VI" URL="../Control_EU/OptionPACK5.ctl"/>
-			<Item Name="SE_Read Delimited Spreadsheet (DBL).vi" Type="VI" URL="../../LV_Star/SubVI/SE_Read Delimited Spreadsheet (DBL).vi"/>
 			<Item Name="Status_pack5.ctl" Type="VI" URL="../Control_EU/Status_pack5.ctl"/>
 			<Item Name="test2.vi" Type="VI" URL="../../_lib/LeCroy Wave Series/test2.vi"/>
 			<Item Name="UNDT_ClusterPackRevers (Type).ctl" Type="VI" URL="../Control_EU/UNDT_ClusterPackRevers (Type).ctl"/>
@@ -223,7 +222,7 @@
 				<Property Name="Bld_previewCacheID" Type="Str">{819F89E0-E8C9-4D77-93FD-B3F746B6F440}</Property>
 				<Property Name="Bld_supportedLanguage[0]" Type="Str">English</Property>
 				<Property Name="Bld_supportedLanguageCount" Type="Int">1</Property>
-				<Property Name="Bld_version.build" Type="Int">4</Property>
+				<Property Name="Bld_version.build" Type="Int">6</Property>
 				<Property Name="Bld_version.major" Type="Int">2</Property>
 				<Property Name="Bld_version.patch" Type="Int">8</Property>
 				<Property Name="Destination[0].destName" Type="Str">SNK3.exe</Property>
@@ -239,7 +238,7 @@
 				<Property Name="Destination[2].path.type" Type="Str">relativeToProject</Property>
 				<Property Name="DestinationCount" Type="Int">3</Property>
 				<Property Name="Exe_iconItemID" Type="Ref">/My Computer/ico/SNK3_v2.ico</Property>
-				<Property Name="Source[0].itemID" Type="Str">{C436C113-9BE0-49B2-A591-25DCD509E28E}</Property>
+				<Property Name="Source[0].itemID" Type="Str">{FAC6A5E5-77C7-49FC-9B6D-2B9201776335}</Property>
 				<Property Name="Source[0].type" Type="Str">Container</Property>
 				<Property Name="Source[1].destinationIndex" Type="Int">0</Property>
 				<Property Name="Source[1].itemID" Type="Ref">/My Computer/SNK3_HF.vi</Property>
@@ -254,7 +253,7 @@
 				<Property Name="Source[3].Container.applyInclusion" Type="Bool">true</Property>
 				<Property Name="Source[3].Container.depDestIndex" Type="Int">0</Property>
 				<Property Name="Source[3].destinationIndex" Type="Int">0</Property>
-				<Property Name="Source[3].itemID" Type="Ref">/My Computer/Log</Property>
+				<Property Name="Source[3].itemID" Type="Ref">/My Computer/log</Property>
 				<Property Name="Source[3].sourceInclusion" Type="Str">Include</Property>
 				<Property Name="Source[3].type" Type="Str">Container</Property>
 				<Property Name="SourceCount" Type="Int">4</Property>
